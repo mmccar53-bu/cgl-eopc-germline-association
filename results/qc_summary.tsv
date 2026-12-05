@@ -1,0 +1,13 @@
+step	count
+samples in both files	1364
+samples removed: low call rate	0
+samples removed: case aged 50 or older	0
+possible duplicate pairs	0
+cases kept	473
+controls kept	891
+samples missing age	28
+samples missing smoking history	219
+samples missing BMI	69
+input variants	3364
+variants after call rate filter	3178
+variants after minor allele count filter	1934

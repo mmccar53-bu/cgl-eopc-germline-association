@@ -1,0 +1,13 @@
+name: eopc
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - r-base=4.4.3
+  - bcftools
+  - r-data.table
+  - r-r.utils
+  - r-logistf
+  - r-ggplot2
+  - r-patchwork

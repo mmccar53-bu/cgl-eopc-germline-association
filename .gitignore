@@ -1,0 +1,5 @@
+data/
+work/
+.Rhistory
+.RData
+.DS_Store
